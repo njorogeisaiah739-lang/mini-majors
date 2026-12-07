@@ -1,0 +1,14 @@
+/* Mini Majors Christmas 2026 add-on — preserves existing site styles */
+.mm-christmas-banner{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#111 0%,#251014 55%,#111 100%);color:#fff;border-block:2px solid #c99a35;padding:clamp(34px,6vw,72px) 20px;text-align:center}
+.mm-christmas-banner:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,#c51e3233,transparent 32%),radial-gradient(circle at 85% 80%,#d6a83c22,transparent 35%);z-index:-1}
+.mm-christmas-inner{max-width:900px;margin:auto}
+.mm-christmas-kicker{color:#e4bd5b;text-transform:uppercase;letter-spacing:3px;font-size:.78rem;font-weight:800}
+.mm-christmas-banner h2{color:#fff;font-size:clamp(2rem,5vw,3.8rem);line-height:1.05;margin:12px 0}
+.mm-christmas-banner h2 span{color:#e4bd5b}
+.mm-christmas-banner p{max-width:700px;margin:0 auto 22px;color:#f0e8df;font-size:1.05rem}
+.mm-christmas-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.mm-christmas-btn{display:inline-block;padding:12px 20px;border-radius:4px;background:#c51e32;color:#fff!important;text-decoration:none!important;font-weight:800;border:1px solid #c51e32}
+.mm-christmas-btn.alt{background:#e4bd5b;color:#17120a!important;border-color:#e4bd5b}
+.mm-christmas-note{margin-top:16px!important;font-size:.82rem!important;color:#d5c9bc!important}
+.mm-christmas-banner a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){.mm-christmas-banner h2{animation:mmGlow 3.5s ease-in-out infinite alternate}@keyframes mmGlow{from{text-shadow:0 0 0 #e4bd5b00}to{text-shadow:0 0 22px #e4bd5b55}}}

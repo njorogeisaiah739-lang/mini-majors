@@ -1,9 +1,35 @@
-MINI MAJORS DANCE CREW — WEBSITE STARTER
+MINI MAJORS — CHRISTMAS 2026 WEBSITE ADD-ON
 
-1. Extract this ZIP to a folder on Windows.
-2. Double-click index.html to preview the website. No installation is needed.
-3. For hosting, upload the contents of the extracted folder (index.html, style.css, script.js, assets) to the root of your GitHub repository. Connect that repository to a Cloudflare Pages project configured for static HTML, with no build command and the repository root as output. Future GitHub pushes can deploy automatically after integration is configured.
+IMPORTANT:
+This is an ADD-ON for your existing Mini Majors Dance Crew website.
+It does not replace your existing homepage, dance crew information, pictures,
+videos, gallery, stylesheets or scripts.
 
-Included: rotating hero, animated photo walls, floating photographs, scroll reveals, lightbox, mobile menu, media feature and enquiry form. Uses local authentic photos, no external dependencies.
+WHAT IT ADDS:
+- A black, red and gold Christmas 2026 booking banner.
+- Promotes hiring Mini Majors dancers for Christmas parties, corporate events,
+  weddings and private celebrations.
+- Buttons that take visitors to the existing booking area (#book).
 
-Before publishing: confirm photo permissions (including guardian permission where relevant), identities, official contact details, event details, social links and services. The booking form only generates a local text file and does not transmit enquiries. Connect a real backend or verified booking contact before accepting online bookings. Academy, merchandise, payment, recruitment and individual dancer profiles are not enabled because details are unavailable. No tracking cookies are used. The MCity photograph is included as an unpublished asset pending confirmation. No live deployment has been performed.
+FILES:
+- christmas-addon.css
+- christmas-addon.js
+
+HOW TO ADD IT TO YOUR EXISTING GITHUB WEBSITE:
+1. Download and extract this ZIP.
+2. In your existing GitHub repository (mini-majors), click Add file > Upload files.
+3. Upload BOTH christmas-addon.css and christmas-addon.js to the repository root.
+4. Open index.html in GitHub and click the pencil (Edit) button.
+5. Find the closing </head> tag. Just BEFORE it, add:
+   <link rel="stylesheet" href="christmas-addon.css">
+6. Find the closing </body> tag. Just BEFORE it, add:
+   <script src="christmas-addon.js"></script>
+7. Click Commit changes.
+8. Wait a few minutes, then refresh your existing website.
+
+The add-on inserts the Christmas promotion after the existing <header>.
+It leaves the existing booking form and other site content in place.
+
+NOTE:
+The website's existing booking form currently prepares an enquiry for download
+rather than sending a booking automatically. This add-on does not change that.
